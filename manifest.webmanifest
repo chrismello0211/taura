@@ -1,0 +1,26 @@
+{
+  "name": "TAURA",
+  "short_name": "TAURA",
+  "description": "Acompanhamento de saúde e redução de danos pra quem usa hormônio: exames, pressão, risco de cada substância, sinais de alerta e relatório pro médico.",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1c0906",
+  "theme_color": "#1c0906",
+  "categories": ["health", "medical", "fitness"],
+  "prefer_related_applications": false,
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Emergência", "short_name": "SOS", "url": "./#sos", "icons": [{ "src": "icon-192.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "Pressão", "url": "./#pressao", "icons": [{ "src": "icon-192.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "Catálogo", "url": "./#catalogo", "icons": [{ "src": "icon-192.png", "sizes": "192x192", "type": "image/png" }] }
+  ]
+}
