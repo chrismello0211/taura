@@ -1,6 +1,6 @@
 /* TAURA: estado, contas e pecas de interface.
    Tudo fica em localStorage, chave taura.v1. Nada sai do aparelho. */
-window.TAURA_VERSAO = '2026.12.23.2';
+window.TAURA_VERSAO = '2026.12.23.3';
 (() => {
   'use strict';
   const W = window, CHAVE = 'taura.v1', DIA = 864e5;
